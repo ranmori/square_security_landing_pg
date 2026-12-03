@@ -4,9 +4,9 @@ export const en: Dict = {
   meta: {
     ogLocale: 'en_US',
     brandName: 'Square Security',
-    defaultTitle: 'Square Security – Security Services in Schweinfurt, Germany',
+    defaultTitle: 'Square Security – Security Services in Hanau, Germany',
     defaultDescription:
-      'Certified security company from Schweinfurt, Germany: event security, property protection, security for refugee accommodation, patrol services and personal protection.',
+      'Certified security company from Hanau, Germany: event security, property protection, security for refugee accommodation, patrol services and personal protection.',
   },
   nav: {
     home: 'Home',
@@ -23,13 +23,13 @@ export const en: Dict = {
     breadcrumb: 'Breadcrumb',
   },
   home: {
-    eyebrow: 'Security services from Schweinfurt',
+    eyebrow: 'Security services from Hanau',
     title: 'In the interest of your security',
     lead: 'Square Security protects events, buildings, accommodation facilities and people – reliably, with commitment and with measures that adapt to your situation.',
     primaryCta: 'Request a quote',
     secondaryCta: 'Our services',
     callHint: 'Or call us directly:',
-    heroCardTitle: 'Your security partner in Lower Franconia',
+    heroCardTitle: 'Your security partner in the Rhine-Main region',
     illustrationAlt: 'Animated short film: a security officer radios in, checks a night checkpoint and an ID at the gate, lets guests into an event and salutes',
     playFilm: 'Play film',
     pauseFilm: 'Pause film',
@@ -109,7 +109,7 @@ export const en: Dict = {
     lead: 'From events to personal protection: we offer security solutions that fit your property, your occasion and your needs.',
     metaTitle: 'Services',
     metaDescription:
-      'Security services by Square Security from Schweinfurt, Germany: event security, property protection, refugee accommodation security, patrol services and personal protection.',
+      'Security services by Square Security from Hanau, Germany: event security, property protection, refugee accommodation security, patrol services and personal protection.',
     learnMore: 'Learn more',
     highlightsTitle: 'At a glance',
     audienceTitle: 'Who is it for?',
@@ -128,7 +128,7 @@ export const en: Dict = {
   contact: {
     metaTitle: 'Contact',
     metaDescription:
-      'Contact Square Security in Schweinfurt, Germany – by phone, by email or via the enquiry form. Personal consultation, free of charge.',
+      'Contact Square Security in Hanau, Germany – by phone, by email or via the enquiry form. Personal consultation, free of charge.',
     eyebrow: 'Contact',
     title: 'Get in touch',
     lead: 'Tell us what you need. We will get back to you as soon as possible with personal advice and a free, no-obligation quote.',
@@ -170,10 +170,10 @@ export const en: Dict = {
   careers: {
     metaTitle: 'Careers',
     metaDescription:
-      'Jobs at Square Security in Schweinfurt, Germany: security officer (m/f/d), full-time, part-time or mini-job. Apply online now.',
+      'Jobs at Square Security in Hanau, Germany: security officer (m/f/d), full-time, part-time or mini-job. Apply online now.',
     eyebrow: 'Careers',
     title: 'Work at Square Security',
-    lead: 'Want to take on responsibility and protect people? We are looking for reliable new team members in and around Schweinfurt.',
+    lead: 'Want to take on responsibility and protect people? We are looking for reliable new team members in and around Hanau.',
     benefitsEyebrow: 'Your workplace',
     benefitsTitle: 'Why Square Security?',
     photoAlt: 'Square Security staff talking in front of the company sign',
@@ -248,7 +248,7 @@ export const en: Dict = {
     { days: 'Sunday', time: 'closed' },
   ],
   footer: {
-    tagline: 'Certified security company from Schweinfurt – in the interest of your security.',
+    tagline: 'Certified security company from Hanau – in the interest of your security.',
     servicesTitle: 'Services',
     companyTitle: 'Company',
     contactTitle: 'Contact',

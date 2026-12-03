@@ -5,7 +5,7 @@ order: 4
 title: Patrol and district services
 navTitle: Patrol service
 metaTitle: Patrol and District Services
-metaDescription: Mobile security patrols for commercial properties, public institutions, residential complexes and large sites. Square Security from Schweinfurt, Germany.
+metaDescription: Mobile security patrols for commercial properties, public institutions, residential complexes and large sites. Square Security from Hanau, Germany.
 summary: Mobile patrols for commercial properties, public institutions, residential complexes and large sites – on their own or in addition to property protection.
 highlights:
   - Regular and irregular patrol drives

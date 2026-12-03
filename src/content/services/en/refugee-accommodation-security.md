@@ -5,7 +5,7 @@ order: 3
 title: Security for asylum and refugee accommodation
 navTitle: Refugee accommodation
 metaTitle: Security for Refugee Accommodation
-metaDescription: Multilingual security staff trained in de-escalation for asylum and refugee accommodation. Experience since 2020. Square Security from Schweinfurt, Germany.
+metaDescription: Multilingual security staff trained in de-escalation for asylum and refugee accommodation. Experience since 2020. Square Security from Hanau, Germany.
 summary: Multilingual security staff trained in de-escalation for asylum and refugee accommodation – with experience since 2020.
 highlights:
   - Multilingual security officers

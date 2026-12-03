@@ -5,7 +5,7 @@ order: 2
 title: Werk- und Objektschutz
 navTitle: Objektschutz
 metaTitle: Werk- und Objektschutz
-metaDescription: Objektschutz für Gebäude, Betriebsgelände und Anlagen – Schutz vor Diebstahl, Vandalismus und Beschädigung. Square Security aus Schweinfurt.
+metaDescription: Objektschutz für Gebäude, Betriebsgelände und Anlagen – Schutz vor Diebstahl, Vandalismus und Beschädigung. Square Security aus Hanau.
 summary: Schutz von Gebäuden, Anlagen und Betriebsgeländen vor Diebstahl, Vandalismus und Beschädigung – damit Ihr Betrieb ungestört weiterläuft.
 highlights:
   - Präsenz vor Ort durch geschultes Sicherheitspersonal

@@ -5,7 +5,7 @@ order: 2
 title: Facility and property protection
 navTitle: Property protection
 metaTitle: Facility and Property Protection
-metaDescription: Property protection for buildings, company sites and facilities – protection against theft, vandalism and damage. Square Security from Schweinfurt, Germany.
+metaDescription: Property protection for buildings, company sites and facilities – protection against theft, vandalism and damage. Square Security from Hanau, Germany.
 summary: Protection of buildings, facilities and company sites against theft, vandalism and damage – so your business keeps running without disruption.
 highlights:
   - On-site presence of trained security staff

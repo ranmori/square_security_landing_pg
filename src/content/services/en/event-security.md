@@ -5,7 +5,7 @@ order: 1
 title: Event and venue security
 navTitle: Event security
 metaTitle: Event Security
-metaDescription: Security services for events, fairs and festivals – from consultation and security concept to on-site operations. Square Security from Schweinfurt, Germany.
+metaDescription: Security services for events, fairs and festivals – from consultation and security concept to on-site operations. Square Security from Hanau, Germany.
 summary: A complete security package for your event – from the first consultation and a tailored security concept to professional on-site staff.
 highlights:
   - Consultation and risk assessment before the event

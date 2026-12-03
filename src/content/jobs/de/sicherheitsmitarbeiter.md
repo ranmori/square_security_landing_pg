@@ -3,11 +3,11 @@ lang: de
 key: security-officer
 order: 1
 title: Sicherheitsmitarbeiter (m/w/d)
-location: Schweinfurt und Umgebung
+location: Hanau und Umgebung
 employmentTypes: [FULL_TIME, PART_TIME]
 employmentLabel: Vollzeit, Teilzeit oder Minijob
 datePosted: 2026-09-14
-summary: Sorgen Sie mit uns für Sicherheit bei Veranstaltungen, in Gebäuden und auf Betriebsgeländen in Schweinfurt und Umgebung.
+summary: Sorgen Sie mit uns für Sicherheit bei Veranstaltungen, in Gebäuden und auf Betriebsgeländen in Hanau und Umgebung.
 tasks:
   - "Werk- und Objektschutz: Zutrittskontrolle, Kontrollgänge und Dokumentation"
   - "Veranstaltungsschutz: Einlass, Taschenkontrollen und Ordnungsdienst"

@@ -5,7 +5,7 @@ order: 5
 title: Personenschutz
 navTitle: Personenschutz
 metaTitle: Personenschutz
-metaDescription: Diskreter Personenschutz für Privatpersonen, Führungskräfte und Gäste – abgestimmt auf Ihren Alltag, Ihre Termine und Reisen. Square Security aus Schweinfurt.
+metaDescription: Diskreter Personenschutz für Privatpersonen, Führungskräfte und Gäste – abgestimmt auf Ihren Alltag, Ihre Termine und Reisen. Square Security aus Hanau.
 summary: Diskreter persönlicher Schutz für Privatpersonen, Führungskräfte und Gäste – abgestimmt auf Ihren Alltag, Ihre Termine und Ihre Reisen.
 highlights:
   - Persönliches Vorgespräch und Einschätzung der Gefährdung

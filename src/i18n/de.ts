@@ -2,9 +2,9 @@ export const de = {
   meta: {
     ogLocale: 'de_DE',
     brandName: 'Square Security',
-    defaultTitle: 'Square Security – Sicherheitsdienst in Schweinfurt',
+    defaultTitle: 'Square Security – Sicherheitsdienst in Hanau',
     defaultDescription:
-      'Zertifizierter Sicherheitsdienst aus Schweinfurt: Veranstaltungsschutz, Werk- und Objektschutz, Sicherheitsdienst für Flüchtlingsunterkünfte, Streifendienst und Personenschutz.',
+      'Zertifizierter Sicherheitsdienst aus Hanau: Veranstaltungsschutz, Werk- und Objektschutz, Sicherheitsdienst für Flüchtlingsunterkünfte, Streifendienst und Personenschutz.',
   },
   nav: {
     home: 'Startseite',
@@ -21,13 +21,13 @@ export const de = {
     breadcrumb: 'Brotkrumennavigation',
   },
   home: {
-    eyebrow: 'Sicherheitsdienst aus Schweinfurt',
+    eyebrow: 'Sicherheitsdienst aus Hanau',
     title: 'Im Interesse Ihrer Sicherheit',
     lead: 'Square Security schützt Veranstaltungen, Gebäude, Unterkünfte und Menschen – zuverlässig, engagiert und mit Maßnahmen, die sich an Ihre Situation anpassen.',
     primaryCta: 'Angebot anfragen',
     secondaryCta: 'Unsere Leistungen',
     callHint: 'Oder direkt anrufen:',
-    heroCardTitle: 'Ihr Sicherheitspartner in Unterfranken',
+    heroCardTitle: 'Ihr Sicherheitspartner in Rhein-Main',
     illustrationAlt: 'Animierter Kurzfilm: Sicherheitskraft meldet sich per Funk, kontrolliert nachts einen Kontrollpunkt und einen Ausweis am Tor, lässt Gäste zur Veranstaltung ein und salutiert',
     playFilm: 'Film abspielen',
     pauseFilm: 'Film pausieren',
@@ -107,7 +107,7 @@ export const de = {
     lead: 'Von der Veranstaltung bis zum Personenschutz: Wir bieten Sicherheitslösungen, die zu Ihrem Objekt, Ihrem Anlass und Ihrem Bedarf passen.',
     metaTitle: 'Leistungen',
     metaDescription:
-      'Sicherheitsleistungen von Square Security aus Schweinfurt: Veranstaltungsschutz, Werk- und Objektschutz, Flüchtlingsunterkünfte, Streifendienst und Personenschutz.',
+      'Sicherheitsleistungen von Square Security aus Hanau: Veranstaltungsschutz, Werk- und Objektschutz, Flüchtlingsunterkünfte, Streifendienst und Personenschutz.',
     learnMore: 'Mehr erfahren',
     highlightsTitle: 'Leistungen im Überblick',
     audienceTitle: 'Für wen?',
@@ -126,7 +126,7 @@ export const de = {
   contact: {
     metaTitle: 'Kontakt',
     metaDescription:
-      'Kontaktieren Sie Square Security in Schweinfurt – telefonisch, per E-Mail oder über das Anfrageformular. Persönliche und unverbindliche Beratung.',
+      'Kontaktieren Sie Square Security in Hanau – telefonisch, per E-Mail oder über das Anfrageformular. Persönliche und unverbindliche Beratung.',
     eyebrow: 'Kontakt',
     title: 'Kontakt aufnehmen',
     lead: 'Schildern Sie uns Ihr Anliegen. Wir melden uns schnellstmöglich mit einer persönlichen Beratung und einem unverbindlichen Angebot.',
@@ -168,10 +168,10 @@ export const de = {
   careers: {
     metaTitle: 'Karriere',
     metaDescription:
-      'Jobs bei Square Security in Schweinfurt: Sicherheitsmitarbeiter (m/w/d) in Vollzeit, Teilzeit oder als Minijob. Jetzt online bewerben.',
+      'Jobs bei Square Security in Hanau: Sicherheitsmitarbeiter (m/w/d) in Vollzeit, Teilzeit oder als Minijob. Jetzt online bewerben.',
     eyebrow: 'Karriere',
     title: 'Arbeiten bei Square Security',
-    lead: 'Sie möchten Verantwortung übernehmen und Menschen schützen? Wir suchen zuverlässige Verstärkung für unser Team in Schweinfurt und Umgebung.',
+    lead: 'Sie möchten Verantwortung übernehmen und Menschen schützen? Wir suchen zuverlässige Verstärkung für unser Team in Hanau und Umgebung.',
     benefitsEyebrow: 'Ihr Arbeitsplatz',
     benefitsTitle: 'Warum Square Security?',
     photoAlt: 'Mitarbeitende von Square Security im Gespräch vor dem Firmenaufsteller',
@@ -246,7 +246,7 @@ export const de = {
     { days: 'Sonntag', time: 'geschlossen' },
   ],
   footer: {
-    tagline: 'Zertifizierter Sicherheitsdienst aus Schweinfurt – im Interesse Ihrer Sicherheit.',
+    tagline: 'Zertifizierter Sicherheitsdienst aus Hanau – im Interesse Ihrer Sicherheit.',
     servicesTitle: 'Leistungen',
     companyTitle: 'Unternehmen',
     contactTitle: 'Kontakt',

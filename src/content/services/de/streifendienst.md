@@ -5,7 +5,7 @@ order: 4
 title: Streifen- und Revierdienst
 navTitle: Streifendienst
 metaTitle: Streifen- und Revierdienst
-metaDescription: Mobile Kontrollen für Gewerbeobjekte, öffentliche Einrichtungen, Wohnanlagen und große Gelände. Square Security aus Schweinfurt.
+metaDescription: Mobile Kontrollen für Gewerbeobjekte, öffentliche Einrichtungen, Wohnanlagen und große Gelände. Square Security aus Hanau.
 summary: Mobile Kontrollen für Gewerbeobjekte, öffentliche Einrichtungen, Wohnanlagen und große Gelände – allein oder als Ergänzung zum Objektschutz.
 highlights:
   - Regelmäßige und unregelmäßige Kontrollfahrten

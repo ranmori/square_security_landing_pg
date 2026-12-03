@@ -5,7 +5,7 @@ order: 3
 title: Sicherheitsdienst für Asyl- und Flüchtlingsunterkünfte
 navTitle: Flüchtlingsunterkünfte
 metaTitle: Sicherheitsdienst für Flüchtlingsunterkünfte
-metaDescription: Mehrsprachiges, in Deeskalation geschultes Sicherheitspersonal für Asyl- und Flüchtlingsunterkünfte. Erfahrung seit 2020. Square Security aus Schweinfurt.
+metaDescription: Mehrsprachiges, in Deeskalation geschultes Sicherheitspersonal für Asyl- und Flüchtlingsunterkünfte. Erfahrung seit 2020. Square Security aus Hanau.
 summary: Mehrsprachiges, in Deeskalation geschultes Sicherheitspersonal für Asyl- und Flüchtlingsunterkünfte – mit Erfahrung seit 2020.
 highlights:
   - Mehrsprachige Sicherheitskräfte

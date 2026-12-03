@@ -5,7 +5,7 @@ order: 5
 title: Personal protection
 navTitle: Personal protection
 metaTitle: Personal Protection
-metaDescription: Discreet personal protection for private individuals, executives and guests – tailored to your daily life, appointments and travel. Square Security from Schweinfurt, Germany.
+metaDescription: Discreet personal protection for private individuals, executives and guests – tailored to your daily life, appointments and travel. Square Security from Hanau, Germany.
 summary: Discreet personal protection for private individuals, executives and guests – tailored to your daily life, your appointments and your travel.
 highlights:
   - Personal briefing and threat assessment

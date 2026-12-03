@@ -5,7 +5,7 @@ order: 1
 title: Event- und Veranstaltungsschutz
 navTitle: Veranstaltungsschutz
 metaTitle: Veranstaltungsschutz & Eventsicherheit
-metaDescription: Sicherheitsdienst für Veranstaltungen, Feste und Festivals – von der Beratung über das Sicherheitskonzept bis zum Einsatz vor Ort. Square Security aus Schweinfurt.
+metaDescription: Sicherheitsdienst für Veranstaltungen, Feste und Festivals – von der Beratung über das Sicherheitskonzept bis zum Einsatz vor Ort. Square Security aus Hanau.
 summary: Ein Sicherheitspaket für Ihre Veranstaltung – von der ersten Beratung über das individuelle Sicherheitskonzept bis zum professionellen Personaleinsatz vor Ort.
 highlights:
   - Beratung und Einschätzung der Risiken vor der Veranstaltung

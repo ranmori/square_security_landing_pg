@@ -3,11 +3,11 @@ lang: en
 key: security-officer
 order: 1
 title: Security officer (m/f/d)
-location: Schweinfurt and surrounding area
+location: Hanau and surrounding area
 employmentTypes: [FULL_TIME, PART_TIME]
 employmentLabel: Full-time, part-time or mini-job
 datePosted: 2026-09-14
-summary: Help us keep events, buildings and company sites in and around Schweinfurt safe.
+summary: Help us keep events, buildings and company sites in and around Hanau safe.
 tasks:
   - "Property protection: access control, inspection rounds and documentation"
   - "Event security: entry control, bag checks and stewarding"
